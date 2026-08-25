@@ -1,0 +1,11 @@
+supplier_id,supplier_name,country,incoterm,freight_mode
+S01,Shanghai Precision Components Ltd.,China,FOB Shanghai,Ocean
+S02,Guangzhou Electronics Manufacturing Co.,China,FOB Guangzhou,Ocean
+S03,Shenzhen Hardware & Fastener Co.,China,FOB Shenzhen,Ocean
+S04,Midwest Precision Machining Inc.,USA,FCA Dayton OH,Truck
+S05,Monterrey Manufacturing Solutions,Mexico,FCA Monterrey,Truck
+S06,Hanoi Electronics Assembly JSC,Vietnam,FOB Hai Phong,Ocean
+S07,Taiwan Precision Industries Corp.,Taiwan,FOB Kaohsiung,Ocean
+S08,Great Lakes Fastener Supply Co.,USA,FCA Grand Rapids MI,Truck
+S09,Ontario Metal Works Ltd.,Canada,FCA Windsor ON,Truck
+S10,Ho Chi Minh Hardware Manufacturing,Vietnam,FOB Ho Chi Minh City,Ocean

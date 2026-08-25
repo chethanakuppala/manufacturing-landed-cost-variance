@@ -1,0 +1,865 @@
+{
+  "summary": {
+    "transaction_count": 390,
+    "total_quantity": 992445.0,
+    "total_actual_cost": 7186848.02,
+    "total_standard_cost": 6618922.56,
+    "total_variance": 567925.63,
+    "variance_pct": 8.58,
+    "avg_variance_per_unit": 0.5722
+  },
+  "component_totals": {
+    "ppv": 173031.3,
+    "freight_variance": 67590.49,
+    "duty_variance": 3769.27,
+    "tariff_variance": 300762.41,
+    "brokerage_variance": 16377.28,
+    "subcontract_variance": 6394.73
+  },
+  "part_rollup": [
+    {
+      "part_id": "P-2001",
+      "part_name": "PCB Assembly, Control Board",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 898573.04,
+      "standard_cost": 806035.85,
+      "variance": 92537.19,
+      "variance_pct": 11.481,
+      "quantity": 19935.0,
+      "transactions": 14
+    },
+    {
+      "part_id": "P-2006",
+      "part_name": "Power Supply Unit, 24V",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 564809.92,
+      "standard_cost": 515814.24,
+      "variance": 48995.67,
+      "variance_pct": 9.499,
+      "quantity": 14920.0,
+      "transactions": 11
+    },
+    {
+      "part_id": "P-1004",
+      "part_name": "Gearbox Cover, Die Cast",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 376910.86,
+      "standard_cost": 334155.28,
+      "variance": 42755.61,
+      "variance_pct": 12.795,
+      "quantity": 18590.0,
+      "transactions": 13
+    },
+    {
+      "part_id": "P-1007",
+      "part_name": "Pump Housing, Cast Iron",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 325554.5,
+      "standard_cost": 285005.0,
+      "variance": 40549.5,
+      "variance_pct": 14.228,
+      "quantity": 11975.0,
+      "transactions": 9
+    },
+    {
+      "part_id": "P-2004",
+      "part_name": "Motor Controller Assembly",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 609468.45,
+      "standard_cost": 569040.98,
+      "variance": 40427.45,
+      "variance_pct": 7.104,
+      "quantity": 10335.0,
+      "transactions": 8
+    },
+    {
+      "part_id": "P-2002",
+      "part_name": "Wire Harness, Main Chassis",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 475156.15,
+      "standard_cost": 435535.4,
+      "variance": 39620.78,
+      "variance_pct": 9.097,
+      "quantity": 29850.0,
+      "transactions": 21
+    },
+    {
+      "part_id": "P-1002",
+      "part_name": "Steel Bracket, CNC Milled",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 501346.1,
+      "standard_cost": 463707.0,
+      "variance": 37639.1,
+      "variance_pct": 8.117,
+      "quantity": 38450.0,
+      "transactions": 26
+    },
+    {
+      "part_id": "P-1008",
+      "part_name": "Bearing Carrier, Machined",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 353029.18,
+      "standard_cost": 319951.2,
+      "variance": 33077.98,
+      "variance_pct": 10.338,
+      "quantity": 22985.0,
+      "transactions": 15
+    },
+    {
+      "part_id": "P-1005",
+      "part_name": "Mounting Plate, Stamped Steel",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 385848.54,
+      "standard_cost": 354430.86,
+      "variance": 31417.73,
+      "variance_pct": 8.864,
+      "quantity": 40345.0,
+      "transactions": 30
+    },
+    {
+      "part_id": "P-1001",
+      "part_name": "Aluminum Housing, Machined",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 625711.39,
+      "standard_cost": 600349.75,
+      "variance": 25361.65,
+      "variance_pct": 4.224,
+      "quantity": 25025.0,
+      "transactions": 17
+    },
+    {
+      "part_id": "P-2003",
+      "part_name": "Sensor Module, Temperature",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 309642.81,
+      "standard_cost": 285081.58,
+      "variance": 24561.24,
+      "variance_pct": 8.616,
+      "quantity": 26585.0,
+      "transactions": 19
+    },
+    {
+      "part_id": "P-1003",
+      "part_name": "Precision Shaft, Ground",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 441273.11,
+      "standard_cost": 418465.25,
+      "variance": 22807.86,
+      "variance_pct": 5.45,
+      "quantity": 14525.0,
+      "transactions": 11
+    },
+    {
+      "part_id": "P-2005",
+      "part_name": "Display Module, LCD",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 323248.47,
+      "standard_cost": 301648.26,
+      "variance": 21600.21,
+      "variance_pct": 7.161,
+      "quantity": 13160.0,
+      "transactions": 10
+    },
+    {
+      "part_id": "P-1006",
+      "part_name": "Valve Body, Machined Brass",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 321188.12,
+      "standard_cost": 305015.25,
+      "variance": 16172.87,
+      "variance_pct": 5.302,
+      "quantity": 8475.0,
+      "transactions": 8
+    },
+    {
+      "part_id": "P-3003",
+      "part_name": "Hinge Assembly, Stainless",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 176216.19,
+      "standard_cost": 165449.38,
+      "variance": 10766.8,
+      "variance_pct": 6.508,
+      "quantity": 35015.0,
+      "transactions": 23
+    },
+    {
+      "part_id": "P-3004",
+      "part_name": "Cable Clamp, Nylon/Steel",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 100325.19,
+      "standard_cost": 89723.52,
+      "variance": 10601.68,
+      "variance_pct": 11.816,
+      "quantity": 96810.0,
+      "transactions": 34
+    },
+    {
+      "part_id": "P-3001",
+      "part_name": "Hex Bolt, Grade 8, M10",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 122914.54,
+      "standard_cost": 112662.91,
+      "variance": 10251.62,
+      "variance_pct": 9.099,
+      "quantity": 182450.0,
+      "transactions": 34
+    },
+    {
+      "part_id": "P-3005",
+      "part_name": "Latch Assembly, Draw Type",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 168641.35,
+      "standard_cost": 159446.43,
+      "variance": 9194.92,
+      "variance_pct": 5.767,
+      "quantity": 25885.0,
+      "transactions": 19
+    },
+    {
+      "part_id": "P-3002",
+      "part_name": "Lock Washer, Zinc Plated",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 54288.86,
+      "standard_cost": 49247.02,
+      "variance": 5041.87,
+      "variance_pct": 10.238,
+      "quantity": 211815.0,
+      "transactions": 34
+    },
+    {
+      "part_id": "P-3006",
+      "part_name": "Set Screw, Socket Head, M6",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 52701.25,
+      "standard_cost": 48157.4,
+      "variance": 4543.9,
+      "variance_pct": 9.436,
+      "quantity": 145315.0,
+      "transactions": 34
+    }
+  ],
+  "category_rollup": [
+    {
+      "category": "Electronic Assemblies",
+      "actual_cost": 3180898.84,
+      "standard_cost": 2913156.31,
+      "variance": 267742.54,
+      "variance_pct": 9.191
+    },
+    {
+      "category": "Machined Components",
+      "actual_cost": 3330861.8,
+      "standard_cost": 3081079.59,
+      "variance": 249782.3,
+      "variance_pct": 8.107
+    },
+    {
+      "category": "Fasteners & Hardware",
+      "actual_cost": 675087.38,
+      "standard_cost": 624686.66,
+      "variance": 50400.79,
+      "variance_pct": 8.068
+    }
+  ],
+  "supplier_rollup": [
+    {
+      "supplier_id": "S02",
+      "supplier_name": "Guangzhou Electronics Manufacturing Co.",
+      "country": "China",
+      "actual_cost": 2768711.43,
+      "standard_cost": 2498799.11,
+      "variance": 269912.34,
+      "variance_pct": 10.802,
+      "transactions": 69
+    },
+    {
+      "supplier_id": "S01",
+      "supplier_name": "Shanghai Precision Components Ltd.",
+      "country": "China",
+      "actual_cost": 2520890.81,
+      "standard_cost": 2295932.58,
+      "variance": 224958.27,
+      "variance_pct": 9.798,
+      "transactions": 87
+    },
+    {
+      "supplier_id": "S03",
+      "supplier_name": "Shenzhen Hardware & Fastener Co.",
+      "country": "China",
+      "actual_cost": 854886.81,
+      "standard_cost": 770266.9,
+      "variance": 84620.02,
+      "variance_pct": 10.986,
+      "transactions": 165
+    },
+    {
+      "supplier_id": "S06",
+      "supplier_name": "Hanoi Electronics Assembly JSC",
+      "country": "Vietnam",
+      "actual_cost": 232206.1,
+      "standard_cost": 231088.06,
+      "variance": 1118.03,
+      "variance_pct": 0.484,
+      "transactions": 8
+    },
+    {
+      "supplier_id": "S08",
+      "supplier_name": "Great Lakes Fastener Supply Co.",
+      "country": "USA",
+      "actual_cost": 61986.54,
+      "standard_cost": 62455.23,
+      "variance": -468.68,
+      "variance_pct": -0.75,
+      "transactions": 27
+    },
+    {
+      "supplier_id": "S10",
+      "supplier_name": "Ho Chi Minh Hardware Manufacturing",
+      "country": "Vietnam",
+      "actual_cost": 86152.29,
+      "standard_cost": 87975.14,
+      "variance": -1822.85,
+      "variance_pct": -2.072,
+      "transactions": 11
+    },
+    {
+      "supplier_id": "S09",
+      "supplier_name": "Ontario Metal Works Ltd.",
+      "country": "Canada",
+      "actual_cost": 102354.96,
+      "standard_cost": 104670.35,
+      "variance": -2315.39,
+      "variance_pct": -2.212,
+      "transactions": 8
+    },
+    {
+      "supplier_id": "S07",
+      "supplier_name": "Taiwan Precision Industries Corp.",
+      "country": "Taiwan",
+      "actual_cost": 179981.31,
+      "standard_cost": 183269.14,
+      "variance": -3287.83,
+      "variance_pct": -1.794,
+      "transactions": 6
+    },
+    {
+      "supplier_id": "S04",
+      "supplier_name": "Midwest Precision Machining Inc.",
+      "country": "USA",
+      "actual_cost": 379677.77,
+      "standard_cost": 384466.05,
+      "variance": -4788.28,
+      "variance_pct": -1.245,
+      "transactions": 9
+    }
+  ],
+  "country_rollup": [
+    {
+      "country": "China",
+      "actual_cost": 6144489.05,
+      "standard_cost": 5564998.59,
+      "variance": 579490.63,
+      "tariff_variance": 363691.72,
+      "duty_variance": 2979.49,
+      "variance_pct": 10.413
+    },
+    {
+      "country": "Vietnam",
+      "actual_cost": 318358.39,
+      "standard_cost": 319063.2,
+      "variance": -704.82,
+      "tariff_variance": -20040.38,
+      "duty_variance": 285.61,
+      "variance_pct": -0.221
+    },
+    {
+      "country": "Canada",
+      "actual_cost": 102354.96,
+      "standard_cost": 104670.35,
+      "variance": -2315.39,
+      "tariff_variance": -6177.3,
+      "duty_variance": 72.34,
+      "variance_pct": -2.212
+    },
+    {
+      "country": "Taiwan",
+      "actual_cost": 179981.31,
+      "standard_cost": 183269.14,
+      "variance": -3287.83,
+      "tariff_variance": -11527.81,
+      "duty_variance": 85.57,
+      "variance_pct": -1.794
+    },
+    {
+      "country": "USA",
+      "actual_cost": 441664.31,
+      "standard_cost": 446921.28,
+      "variance": -5256.96,
+      "tariff_variance": -25183.82,
+      "duty_variance": 346.26,
+      "variance_pct": -1.176
+    }
+  ],
+  "monthly_trend": [
+    {
+      "month": "2025-01",
+      "actual_cost": 494729.13,
+      "standard_cost": 486191.55,
+      "variance": 8537.55,
+      "tariff_variance": -2165.23,
+      "freight_variance": -107.66
+    },
+    {
+      "month": "2025-02",
+      "actual_cost": 723624.12,
+      "standard_cost": 725799.8,
+      "variance": -2175.65,
+      "tariff_variance": -13396.6,
+      "freight_variance": 4401.94
+    },
+    {
+      "month": "2025-03",
+      "actual_cost": 669834.31,
+      "standard_cost": 649235.35,
+      "variance": 20598.97,
+      "tariff_variance": -4518.78,
+      "freight_variance": 9871.19
+    },
+    {
+      "month": "2025-04",
+      "actual_cost": 531876.13,
+      "standard_cost": 506873.37,
+      "variance": 25002.74,
+      "tariff_variance": -1981.08,
+      "freight_variance": 10864.99
+    },
+    {
+      "month": "2025-05",
+      "actual_cost": 674448.97,
+      "standard_cost": 665230.07,
+      "variance": 9218.9,
+      "tariff_variance": -1603.39,
+      "freight_variance": 136.78
+    },
+    {
+      "month": "2025-06",
+      "actual_cost": 650620.15,
+      "standard_cost": 622177.81,
+      "variance": 28442.39,
+      "tariff_variance": -994.61,
+      "freight_variance": 3822.37
+    },
+    {
+      "month": "2025-07",
+      "actual_cost": 440395.95,
+      "standard_cost": 389664.15,
+      "variance": 50731.81,
+      "tariff_variance": 40191.06,
+      "freight_variance": 270.99
+    },
+    {
+      "month": "2025-08",
+      "actual_cost": 645935.77,
+      "standard_cost": 552067.6,
+      "variance": 93868.18,
+      "tariff_variance": 57437.26,
+      "freight_variance": 14686.86
+    },
+    {
+      "month": "2025-09",
+      "actual_cost": 552194.51,
+      "standard_cost": 467232.27,
+      "variance": 84962.28,
+      "tariff_variance": 50069.07,
+      "freight_variance": 11992.84
+    },
+    {
+      "month": "2025-10",
+      "actual_cost": 550209.71,
+      "standard_cost": 479834.09,
+      "variance": 70375.64,
+      "tariff_variance": 50002.89,
+      "freight_variance": 2917.26
+    },
+    {
+      "month": "2025-11",
+      "actual_cost": 809662.05,
+      "standard_cost": 692173.09,
+      "variance": 117488.99,
+      "tariff_variance": 81126.29,
+      "freight_variance": 7449.89
+    },
+    {
+      "month": "2025-12",
+      "actual_cost": 443317.22,
+      "standard_cost": 382443.41,
+      "variance": 60873.83,
+      "tariff_variance": 46595.53,
+      "freight_variance": 1283.04
+    }
+  ],
+  "tariff_impact": {
+    "china_transactions_before": 173,
+    "china_transactions_after": 148,
+    "avg_tariff_rate_before": 0.075,
+    "avg_tariff_rate_after": 0.25,
+    "tariff_dollars_before": 196366.27,
+    "tariff_dollars_after": 504740.82,
+    "tariff_variance_before": 4564.27,
+    "tariff_variance_after": 359127.45
+  },
+  "sourcing_scenarios": [
+    {
+      "part_id": "P-2004",
+      "part_name": "Motor Controller Assembly",
+      "primary_supplier": "S02",
+      "alt_supplier": "S07",
+      "avg_primary_landed_cost": 60.7,
+      "avg_alt_landed_cost": 52.4285,
+      "actual_blended_cost": 609468.45,
+      "all_primary_scenario_cost": 627334.93,
+      "all_alt_scenario_cost": 541848.76,
+      "best_case_savings_vs_actual": 67619.69,
+      "cheaper_source": "S07"
+    },
+    {
+      "part_id": "P-2002",
+      "part_name": "Wire Harness, Main Chassis",
+      "primary_supplier": "S02",
+      "alt_supplier": "S06",
+      "avg_primary_landed_cost": 16.3226,
+      "avg_alt_landed_cost": 13.9461,
+      "actual_blended_cost": 475156.15,
+      "all_primary_scenario_cost": 487228.36,
+      "all_alt_scenario_cost": 416292.29,
+      "best_case_savings_vs_actual": 58863.86,
+      "cheaper_source": "S06"
+    },
+    {
+      "part_id": "P-1002",
+      "part_name": "Steel Bracket, CNC Milled",
+      "primary_supplier": "S01",
+      "alt_supplier": "S09",
+      "avg_primary_landed_cost": 13.1995,
+      "avg_alt_landed_cost": 11.5892,
+      "actual_blended_cost": 501346.1,
+      "all_primary_scenario_cost": 507521.58,
+      "all_alt_scenario_cost": 445605.68,
+      "best_case_savings_vs_actual": 55740.42,
+      "cheaper_source": "S09"
+    },
+    {
+      "part_id": "P-1001",
+      "part_name": "Aluminum Housing, Machined",
+      "primary_supplier": "S01",
+      "alt_supplier": "S04",
+      "avg_primary_landed_cost": 25.3712,
+      "avg_alt_landed_cost": 23.514,
+      "actual_blended_cost": 625711.39,
+      "all_primary_scenario_cost": 634913.89,
+      "all_alt_scenario_cost": 588437.13,
+      "best_case_savings_vs_actual": 37274.26,
+      "cheaper_source": "S04"
+    },
+    {
+      "part_id": "P-1005",
+      "part_name": "Mounting Plate, Stamped Steel",
+      "primary_supplier": "S03",
+      "alt_supplier": "S09",
+      "avg_primary_landed_cost": 9.7325,
+      "avg_alt_landed_cost": 8.7083,
+      "actual_blended_cost": 385848.54,
+      "all_primary_scenario_cost": 392659.73,
+      "all_alt_scenario_cost": 351336.89,
+      "best_case_savings_vs_actual": 34511.65,
+      "cheaper_source": "S09"
+    },
+    {
+      "part_id": "P-1003",
+      "part_name": "Precision Shaft, Ground",
+      "primary_supplier": "S01",
+      "alt_supplier": "S04",
+      "avg_primary_landed_cost": 31.0732,
+      "avg_alt_landed_cost": 28.1215,
+      "actual_blended_cost": 441273.11,
+      "all_primary_scenario_cost": 451338.48,
+      "all_alt_scenario_cost": 408464.8,
+      "best_case_savings_vs_actual": 32808.31,
+      "cheaper_source": "S04"
+    },
+    {
+      "part_id": "P-2001",
+      "part_name": "PCB Assembly, Control Board",
+      "primary_supplier": "S02",
+      "alt_supplier": "S06",
+      "avg_primary_landed_cost": 45.1907,
+      "avg_alt_landed_cost": 43.7096,
+      "actual_blended_cost": 898573.04,
+      "all_primary_scenario_cost": 900876.12,
+      "all_alt_scenario_cost": 871350.88,
+      "best_case_savings_vs_actual": 27222.16,
+      "cheaper_source": "S06"
+    },
+    {
+      "part_id": "P-2005",
+      "part_name": "Display Module, LCD",
+      "primary_supplier": "S02",
+      "alt_supplier": "S06",
+      "avg_primary_landed_cost": 25.3846,
+      "avg_alt_landed_cost": 22.7506,
+      "actual_blended_cost": 323248.47,
+      "all_primary_scenario_cost": 334060.83,
+      "all_alt_scenario_cost": 299398.05,
+      "best_case_savings_vs_actual": 23850.42,
+      "cheaper_source": "S06"
+    },
+    {
+      "part_id": "P-1006",
+      "part_name": "Valve Body, Machined Brass",
+      "primary_supplier": "S01",
+      "alt_supplier": "S04",
+      "avg_primary_landed_cost": 40.2396,
+      "avg_alt_landed_cost": 35.9724,
+      "actual_blended_cost": 321188.12,
+      "all_primary_scenario_cost": 341030.42,
+      "all_alt_scenario_cost": 304866.23,
+      "best_case_savings_vs_actual": 16321.89,
+      "cheaper_source": "S04"
+    },
+    {
+      "part_id": "P-3003",
+      "part_name": "Hinge Assembly, Stainless",
+      "primary_supplier": "S03",
+      "alt_supplier": "S10",
+      "avg_primary_landed_cost": 5.2129,
+      "avg_alt_landed_cost": 4.6206,
+      "actual_blended_cost": 176216.19,
+      "all_primary_scenario_cost": 182530.9,
+      "all_alt_scenario_cost": 161788.87,
+      "best_case_savings_vs_actual": 14427.32,
+      "cheaper_source": "S10"
+    },
+    {
+      "part_id": "P-3004",
+      "part_name": "Cable Clamp, Nylon/Steel",
+      "primary_supplier": "S03",
+      "alt_supplier": "S08",
+      "avg_primary_landed_cost": 1.0483,
+      "avg_alt_landed_cost": 0.8909,
+      "actual_blended_cost": 100325.19,
+      "all_primary_scenario_cost": 101484.24,
+      "all_alt_scenario_cost": 86248.9,
+      "best_case_savings_vs_actual": 14076.29,
+      "cheaper_source": "S08"
+    },
+    {
+      "part_id": "P-2003",
+      "part_name": "Sensor Module, Temperature",
+      "primary_supplier": "S02",
+      "alt_supplier": "S07",
+      "avg_primary_landed_cost": 11.8002,
+      "avg_alt_landed_cost": 11.1226,
+      "actual_blended_cost": 309642.81,
+      "all_primary_scenario_cost": 313708.28,
+      "all_alt_scenario_cost": 295694.84,
+      "best_case_savings_vs_actual": 13947.97,
+      "cheaper_source": "S07"
+    },
+    {
+      "part_id": "P-3005",
+      "part_name": "Latch Assembly, Draw Type",
+      "primary_supplier": "S03",
+      "alt_supplier": "S10",
+      "avg_primary_landed_cost": 6.6605,
+      "avg_alt_landed_cost": 6.0438,
+      "actual_blended_cost": 168641.35,
+      "all_primary_scenario_cost": 172406.41,
+      "all_alt_scenario_cost": 156442.62,
+      "best_case_savings_vs_actual": 12198.73,
+      "cheaper_source": "S10"
+    },
+    {
+      "part_id": "P-3001",
+      "part_name": "Hex Bolt, Grade 8, M10",
+      "primary_supplier": "S03",
+      "alt_supplier": "S08",
+      "avg_primary_landed_cost": 0.6981,
+      "avg_alt_landed_cost": 0.6164,
+      "actual_blended_cost": 122914.54,
+      "all_primary_scenario_cost": 127369.81,
+      "all_alt_scenario_cost": 112458.95,
+      "best_case_savings_vs_actual": 10455.59,
+      "cheaper_source": "S08"
+    },
+    {
+      "part_id": "P-3006",
+      "part_name": "Set Screw, Socket Head, M6",
+      "primary_supplier": "S03",
+      "alt_supplier": "S08",
+      "avg_primary_landed_cost": 0.3749,
+      "avg_alt_landed_cost": 0.3264,
+      "actual_blended_cost": 52701.25,
+      "all_primary_scenario_cost": 54475.61,
+      "all_alt_scenario_cost": 47430.82,
+      "best_case_savings_vs_actual": 5270.43,
+      "cheaper_source": "S08"
+    },
+    {
+      "part_id": "P-3002",
+      "part_name": "Lock Washer, Zinc Plated",
+      "primary_supplier": "S03",
+      "alt_supplier": "S08",
+      "avg_primary_landed_cost": 0.262,
+      "avg_alt_landed_cost": 0.2334,
+      "actual_blended_cost": 54288.86,
+      "all_primary_scenario_cost": 55497.85,
+      "all_alt_scenario_cost": 49445.2,
+      "best_case_savings_vs_actual": 4843.66,
+      "cheaper_source": "S08"
+    }
+  ],
+  "top_unfavorable_parts": [
+    {
+      "part_id": "P-2001",
+      "part_name": "PCB Assembly, Control Board",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 898573.04,
+      "standard_cost": 806035.85,
+      "variance": 92537.19,
+      "variance_pct": 11.481,
+      "quantity": 19935.0,
+      "transactions": 14
+    },
+    {
+      "part_id": "P-2006",
+      "part_name": "Power Supply Unit, 24V",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 564809.92,
+      "standard_cost": 515814.24,
+      "variance": 48995.67,
+      "variance_pct": 9.499,
+      "quantity": 14920.0,
+      "transactions": 11
+    },
+    {
+      "part_id": "P-1004",
+      "part_name": "Gearbox Cover, Die Cast",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 376910.86,
+      "standard_cost": 334155.28,
+      "variance": 42755.61,
+      "variance_pct": 12.795,
+      "quantity": 18590.0,
+      "transactions": 13
+    },
+    {
+      "part_id": "P-1007",
+      "part_name": "Pump Housing, Cast Iron",
+      "category": "Machined Components",
+      "country_of_origin": "China",
+      "actual_cost": 325554.5,
+      "standard_cost": 285005.0,
+      "variance": 40549.5,
+      "variance_pct": 14.228,
+      "quantity": 11975.0,
+      "transactions": 9
+    },
+    {
+      "part_id": "P-2004",
+      "part_name": "Motor Controller Assembly",
+      "category": "Electronic Assemblies",
+      "country_of_origin": "China",
+      "actual_cost": 609468.45,
+      "standard_cost": 569040.98,
+      "variance": 40427.45,
+      "variance_pct": 7.104,
+      "quantity": 10335.0,
+      "transactions": 8
+    }
+  ],
+  "top_favorable_parts": [
+    {
+      "part_id": "P-3006",
+      "part_name": "Set Screw, Socket Head, M6",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 52701.25,
+      "standard_cost": 48157.4,
+      "variance": 4543.9,
+      "variance_pct": 9.436,
+      "quantity": 145315.0,
+      "transactions": 34
+    },
+    {
+      "part_id": "P-3002",
+      "part_name": "Lock Washer, Zinc Plated",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 54288.86,
+      "standard_cost": 49247.02,
+      "variance": 5041.87,
+      "variance_pct": 10.238,
+      "quantity": 211815.0,
+      "transactions": 34
+    },
+    {
+      "part_id": "P-3005",
+      "part_name": "Latch Assembly, Draw Type",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 168641.35,
+      "standard_cost": 159446.43,
+      "variance": 9194.92,
+      "variance_pct": 5.767,
+      "quantity": 25885.0,
+      "transactions": 19
+    },
+    {
+      "part_id": "P-3001",
+      "part_name": "Hex Bolt, Grade 8, M10",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 122914.54,
+      "standard_cost": 112662.91,
+      "variance": 10251.62,
+      "variance_pct": 9.099,
+      "quantity": 182450.0,
+      "transactions": 34
+    },
+    {
+      "part_id": "P-3004",
+      "part_name": "Cable Clamp, Nylon/Steel",
+      "category": "Fasteners & Hardware",
+      "country_of_origin": "China",
+      "actual_cost": 100325.19,
+      "standard_cost": 89723.52,
+      "variance": 10601.68,
+      "variance_pct": 11.816,
+      "quantity": 96810.0,
+      "transactions": 34
+    }
+  ]
+}
